@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+websockets
+python-multipart
+openai-whisper
+torch
+numpy
+gTTS
+SpeechRecognition
+PyAudio
