@@ -93,6 +93,7 @@ The `scripts/` directory contains helper scripts:
 - **`test_websocket.py`**: Tests the backend WebSocket connection independently.
   ```bash
   python3 scripts/test_websocket.py
+  
   ```
 - **`realtime_transcribe.py`**: A standalone CLI version of the real-time transcriber.
   ```bash
